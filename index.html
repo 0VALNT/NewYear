@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>С новым годом!</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+        <link rel="stylesheet" href=".\style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="page1" id="page1">
+            <div class="black" id="black">
+
+            </div>
+            <div class="mainN">
+                <div class="mainN__wrap__wrap">
+                    <div class="mainN__wrap" id="cnf">
+                        <div class="mainN__text">202</div>
+                        <div class="numbers">
+                            <div class="number" id="7">7</div>
+                            <div class="number" id="6">6</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        <div class="page2">
+            <img class="page2__img" src="./s.png" alt="Снежинка">
+            <div class="page2__text_block">
+                <div class="page2__main_text" id="page2__main_text">
+                    <svg
+                        viewBox="0 0 280 150"
+                        width="100vw"
+                        height="50vh"
+                        style="display:block; overflow:visible;"
+                    >
+                        <defs>
+                        <path id="topArc"
+                                d="M 0 115 A 140 75 0 0 1 280 115" />
+                        </defs>
+
+                        <text
+                        fill="#ffffff"
+                        font-size="1.3rem"
+                        font-weight="700"
+                        text-anchor="middle"
+                        letter-spacing="0.1em"
+                        >
+                        <textPath href="#topArc" startOffset="50%" dy="-4" class="text">
+                            С НОВЫМ ГОДОМ!
+                        </textPath>
+                        </text>
+                    </svg>
+                </div>
+                <div class="page2__side_text" id="page2__side_text">Удачи в новом году!</div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+        <script src="./main.js" async defer></script>
+        
+    </body>
+</html>
